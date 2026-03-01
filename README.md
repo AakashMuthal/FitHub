@@ -47,13 +47,7 @@ Create a new database (example: fithub_db).
 
 Import the .sql file included in the project.
 
-📸 Screenshots
-
-(You can add screenshots of your website UI here for better presentation)
-
 📧 Contact
-
-👤 Your Name
 
 GitHub: AakashMuthal
 
